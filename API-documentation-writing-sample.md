@@ -4,3 +4,5 @@ Welcome to the Api_documentation_writing_sample wiki!
 ## Introduction
 -> what is stripe; what's this API all about 
 ### 
+`GET`
+`{{baseUrl}}/v1/balance`
